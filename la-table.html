@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Le repas portugais raconté comme un rituel : les plats au centre, les assiettes qui circulent, et le lien pour réserver une table au Lieutades à Gentilly.">
+<title>La table · Le Lieutades</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script src="kit.js" defer></script>
+<link rel="stylesheet" href="biblio/bouton-cadre.css">
+<script type="module" src="biblio/pose.js"></script>
+<style>
+.compo-61c0dcde { padding: 4rem 0 5rem; }
+.compo-61c0dcde .plats-tete h2 { font-family: var(--titre); font-size: clamp(2.1rem,8vw,3.9rem); line-height: .93; letter-spacing: -.03em; margin: 0 0 .9rem; max-width: 13ch; }
+.compo-61c0dcde .plats-tete p { margin: 0; max-width: 44ch; color: var(--doux); }
+.compo-61c0dcde .plats { display: flex; flex-direction: column; gap: 1.6rem; margin-top: 2.4rem; }
+.compo-61c0dcde .plat { margin: 0; display: grid; gap: .7rem; }
+.compo-61c0dcde .plat svg { display: block; width: 100%; height: auto; filter: drop-shadow(0 10px 18px rgba(0,0,0,.08)); }
+.compo-61c0dcde .plat .fond { fill: #fbf7ec; }
+.compo-61c0dcde .plat-b .fond { fill: #e4ece9; }
+.compo-61c0dcde .plat-c .fond { fill: #f0d9c8; }
+.compo-61c0dcde .plat .bord { fill: none; stroke: rgba(0,0,0,.16); stroke-width: 1.5; }
+.compo-61c0dcde .plat .cerne { fill: none; stroke: rgba(0,0,0,.12); stroke-width: 1; stroke-dasharray: 2 6; }
+.compo-61c0dcde .plat text { font-family: var(--titre); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; fill: #2c3f42; }
+.compo-61c0dcde .plat figcaption { font-size: .95rem; line-height: 1.45; color: var(--doux); max-width: 34ch; }
+.compo-61c0dcde .plat-a { animation: compo-61c0dcde-poser-plat-a linear both; animation-timeline: view(); animation-range: entry 12% cover 45%; }
+.compo-61c0dcde .plat-b { animation: compo-61c0dcde-poser-plat-b linear both; animation-timeline: view(); animation-range: entry 16% cover 48%; }
+.compo-61c0dcde .plat-c { animation: compo-61c0dcde-poser-plat-c linear both; animation-timeline: view(); animation-range: entry 20% cover 50%; }
+@keyframes compo-61c0dcde-poser-plat-a { from { opacity: 0; transform: translateY(26px) rotate(-7deg) scale(.9); } to { opacity: 1; transform: none; } }
+@keyframes compo-61c0dcde-poser-plat-b { from { opacity: 0; transform: translateY(26px) rotate(6deg) scale(.9); } to { opacity: 1; transform: none; } }
+@keyframes compo-61c0dcde-poser-plat-c { from { opacity: 0; transform: translateY(26px) rotate(-4deg) scale(.9); } to { opacity: 1; transform: none; } }
+@media (min-width:52rem) { .compo-61c0dcde .plats { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; align-items: start; }
+.compo-61c0dcde .plat-b { margin-top: 2.6rem; }
+.compo-61c0dcde .plat-c { margin-top: 5.2rem; } }
+@media (prefers-reduced-motion:reduce) { .compo-61c0dcde .plat-a, .compo-61c0dcde .plat-b, .compo-61c0dcde .plat-c { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-61c0dcde, .compo-61c0dcde *, .compo-61c0dcde *::before, .compo-61c0dcde *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-61c0dcde, .compo-61c0dcde *, .compo-61c0dcde *::before, .compo-61c0dcde *::after { animation: none !important; transition: none !important; } }
+.compo-6358187c { padding: 4rem 0 4.5rem; overflow: hidden; }
+.compo-6358187c .mot { font-family: var(--titre); font-size: clamp(3.4rem,15vw,8rem); line-height: .86; letter-spacing: -.045em; margin: 0 0 1.2rem; color: var(--accent); text-transform: lowercase; animation: compo-6358187c-mot-mot linear both; animation-timeline: view(); animation-range: entry 10% cover 50%; }
+.compo-6358187c .piste { position: relative; height: 2px; margin: 0 0 1.8rem; background: repeating-linear-gradient(90deg,var(--ligne) 0 8px,transparent 8px 16px); }
+.compo-6358187c .jeton { position: absolute; top: -9px; left: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--texte); animation: compo-6358187c-jeton-tour linear both; animation-timeline: view(); animation-range: entry 20% cover 60%; }
+.compo-6358187c .servir-texte h2 { font-family: var(--titre); font-size: clamp(1.7rem,5.5vw,2.6rem); line-height: 1; letter-spacing: -.02em; margin: 0 0 .7rem; }
+.compo-6358187c .servir-texte p { margin: 0 0 .9rem; max-width: 46ch; color: var(--doux); }
+.compo-6358187c .servir-texte p:last-child { margin: 0; color: var(--texte); font-weight: 600; }
+@keyframes compo-6358187c-mot-mot { from { opacity: 0; transform: translateX(-6%); } to { opacity: 1; transform: none; } }
+@keyframes compo-6358187c-jeton-tour { from { left: 0; } to { left: calc(100% - 20px); } }
+@media (min-width:52rem) { .compo-6358187c { display: grid; grid-template-columns: .9fr 1.4fr; column-gap: 3rem; align-items: center; }
+.compo-6358187c .mot { grid-column: 1; margin: 0; }
+.compo-6358187c .piste { grid-column: 2; align-self: start; }
+.compo-6358187c .servir-texte { grid-column: 2; } }
+@media (prefers-reduced-motion:reduce) { .compo-6358187c .mot, .compo-6358187c .jeton { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-6358187c, .compo-6358187c *, .compo-6358187c *::before, .compo-6358187c *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-6358187c, .compo-6358187c *, .compo-6358187c *::before, .compo-6358187c *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body data-ambiance="lenis scroll-progress">
+<header class="site-header">
+<p class="bandeau">Maquette non officielle, à valider par la maison.</p>
+<div class="wrap">
+<a class="brand" href="index.html">Le Lieutades</a>
+<nav aria-label="Principal"><ul class="menu">
+<li><a href="index.html">Accueil</a></li>
+<li><a href="la-maison.html">La maison</a></li>
+<li><a href="la-table.html" aria-current="page">La table</a></li>
+</ul></nav>
+<div class="header-actions"><a class="btn" href="reserver.html">Réserver une table</a></div>
+</div>
+</header>
+<main>
+<section class="wrap page-head avec-photo"><div><h1>La table</h1><p class="lede">Au Portugal, les plats ne sont pas posés devant chacun. Ils arrivent au centre, font le tour, et reviennent. On se sert, on repasse, on reste.</p></div><figure><img src="images/table.svg" alt="Table" width="1280" height="854"></figure></section>
+
+<section class="compo compo-61c0dcde" id="assiettes">
+<div class="plats-tete"><h2>Trois assiettes, une table</h2><p>À la table portugaise, les plats restent au milieu et circulent. Trois rôles reviennent toujours.</p></div><div class="plats"><figure class="plat plat-a"><svg viewBox="0 0 220 220" role="img" aria-label="Assiette du milieu"><circle class="fond" cx="110" cy="110" r="108"></circle><circle class="bord" cx="110" cy="110" r="106"></circle><circle class="cerne" cx="110" cy="110" r="84"></circle><path id="arc-a" d="M44 110 A66 66 0 0 1 176 110" fill="none"></path><text><textPath startOffset="50%" text-anchor="middle">le plat du milieu</textPath></text></svg><figcaption>Celui qu'on ne bouge pas. Il reste au centre, et chacun y revient.</figcaption></figure><figure class="plat plat-b"><svg viewBox="0 0 220 220" role="img" aria-label="Assiette qu&#x27;on repasse"><circle class="fond" cx="110" cy="110" r="108"></circle><circle class="bord" cx="110" cy="110" r="106"></circle><circle class="cerne" cx="110" cy="110" r="84"></circle><path id="arc-b" d="M44 110 A66 66 0 0 1 176 110" fill="none"></path><text><textPath startOffset="50%" text-anchor="middle">celui qu'on repasse</textPath></text></svg><figcaption>Le plat qui change de main. On le pousse vers son voisin sans rien demander.</figcaption></figure><figure class="plat plat-c"><svg viewBox="0 0 220 220" role="img" aria-label="Dernière bouchée"><circle class="fond" cx="110" cy="110" r="108"></circle><circle class="bord" cx="110" cy="110" r="106"></circle><circle class="cerne" cx="110" cy="110" r="84"></circle><path id="arc-c" d="M44 110 A66 66 0 0 1 176 110" fill="none"></path><text><textPath startOffset="50%" text-anchor="middle">la dernière bouchée</textPath></text></svg><figcaption>Elle finit dans le plat. Personne ne la prend sans regarder les autres.</figcaption></figure></div>
+</section>
+
+<section class="compo compo-6358187c" id="serve-se">
+<p class="mot">Serve-se</p><div class="piste" aria-hidden="true"><span class="jeton"></span></div><div class="servir-texte"><h2>Les plats font le tour</h2><p>« Serve-se » veut dire : prends, sers-toi, passe-le. Ici, personne ne sert personne. C'est le plat qui se déplace.</p><p>Il revient presque vide. C'est le meilleur signe de la soirée.</p></div>
+</section>
+
+<section class="section"><div class="wrap">
+<div class="split"><figure><img src="images/matieres.svg" alt="Matieres" width="1280" height="720" loading="lazy"></figure><div><h2>On pousse les tables</h2><p>Les tables se rapprochent pour les familles et les bandes d&#x27;amis. On ajoute un couvert, on pousse une table contre la voisine, et le plat du milieu trouve toujours sa place.</p><p>Venez à plusieurs, la maison s&#x27;occupe du reste.</p><a class="btn" href="reserver.html">Réserver une table</a></div></div>
+</div></section>
+
+<section class="section alt"><div class="wrap">
+<div class="section-head"><h2>Un repas qui prend son temps</h2></div>
+<ol class="steps"><li><h3>On s&#x27;installe</h3><p>La table est mise, les verres sont là. On choisit sa place sans cérémonie.</p></li><li><h3>Les plats arrivent au centre</h3><p>Ils se posent au milieu, pas devant chacun. Chacun commence par ce qui est le plus proche de lui.</p></li><li><h3>On reste après le café</h3><p>La table garde ses assiettes un moment. On parle encore, on se ressort un verre.</p></li></ol>
+</div></section>
+
+<section class="cta"><div class="wrap"><h2>Votre table vous attend</h2><p>Une date, un nombre de personnes. La maison vous répond et garde la place.</p><a class="btn" href="reserver.html">Réserver une table</a></div></section>
+</main>
+<footer class="site-footer nuit"><div class="wrap">
+<p class="brand">Le Lieutades</p>
+<ul><li>Gentilly</li></ul><ul><li><a href="index.html">Accueil</a></li><li><a href="la-maison.html">La maison</a></li><li><a href="la-table.html">La table</a></li><li><a href="reserver.html">Réserver</a></li></ul><ul><li><a href="https://pixabay.com">Photos : Pixabay</a></li></ul>
+</div></footer>
+</body>
+</html>

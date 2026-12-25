@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Les murs de chaux, les carreaux bleu-vert et la lumière de cette table portugaise à Gentilly, racontés en trois chapitres. Maquette non officielle.">
+<title>La maison · Le Lieutades</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script src="kit.js" defer></script>
+<link rel="stylesheet" href="biblio/bouton-cadre.css">
+<script type="module" src="biblio/pose.js"></script>
+<style>
+.compo-59aa9e9b { padding: 3.5rem 0 4.5rem; display: grid; gap: 1.4rem; }
+.compo-59aa9e9b .porte-texte h2 { font-family: var(--titre); font-size: clamp(2.1rem,8vw,4rem); line-height: .92; letter-spacing: -.03em; margin: 0 0 .7rem; max-width: 12ch; }
+.compo-59aa9e9b .porte-texte p { margin: 0; max-width: 36ch; color: var(--doux); }
+.compo-59aa9e9b .porte { position: relative; margin: 0; overflow: hidden; aspect-ratio: 5/4; background: var(--fond-2); border: 1px solid var(--ligne); }
+.compo-59aa9e9b .porte img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.compo-59aa9e9b .battant { position: absolute; top: 0; bottom: 0; width: 51%; background: var(--accent); }
+.compo-59aa9e9b .battant-g { left: 0; transform: translateX(-101%); animation: compo-59aa9e9b-battant-g linear both; animation-timeline: view(); animation-range: entry 5% cover 45%; }
+.compo-59aa9e9b .battant-d { right: 0; transform: translateX(101%); animation: compo-59aa9e9b-battant-d linear both; animation-timeline: view(); animation-range: entry 5% cover 45%; }
+.compo-59aa9e9b .porte-note { margin: 0; font-size: .95rem; color: var(--doux); }
+.compo-59aa9e9b .porte-note a { color: var(--accent); font-weight: 600; text-underline-offset: .25em; }
+@keyframes compo-59aa9e9b-battant-g { from { transform: translateX(0); } to { transform: translateX(-101%); } }
+@keyframes compo-59aa9e9b-battant-d { from { transform: translateX(0); } to { transform: translateX(101%); } }
+@media (min-width:52rem) { .compo-59aa9e9b { grid-template-columns: 1fr 1.3fr; column-gap: 3rem; align-items: center; }
+.compo-59aa9e9b .porte-texte { grid-column: 1; }
+.compo-59aa9e9b .porte { grid-column: 2; grid-row: 1/span 2; }
+.compo-59aa9e9b .porte-note { grid-column: 1; } }
+@media (prefers-reduced-motion:reduce) { .compo-59aa9e9b .battant { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-59aa9e9b, .compo-59aa9e9b *, .compo-59aa9e9b *::before, .compo-59aa9e9b *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-59aa9e9b, .compo-59aa9e9b *, .compo-59aa9e9b *::before, .compo-59aa9e9b *::after { animation: none !important; transition: none !important; } }
+.compo-35369267 { padding: 4rem 0; display: grid; gap: 1.6rem; }
+.compo-35369267 .couvert-texte h2 { font-family: var(--titre); font-size: clamp(1.9rem,6.5vw,3.2rem); line-height: .95; letter-spacing: -.02em; margin: 0 0 .7rem; }
+.compo-35369267 .couvert-texte p { margin: 0 0 .9rem; max-width: 40ch; color: var(--doux); }
+.compo-35369267 .couvert-lien a { color: var(--accent); font-weight: 600; text-underline-offset: .25em; }
+.compo-35369267 .couvert-plateau { position: relative; width: 100%; max-width: 28rem; aspect-ratio: 1; margin: 0 auto; background: #a94a2d; border-radius: 3px; overflow: hidden; }
+.compo-35369267 .cv-assiette { position: absolute; left: 28%; top: 30%; width: 44%; aspect-ratio: 1; border-radius: 50%; background: #f7f2e6; box-shadow: 0 0 0 1px rgba(0,0,0,.12); animation: compo-35369267-poser-cv linear both; animation-timeline: view(); animation-range: entry 25% cover 45%; }
+.compo-35369267 .cv-fourchette { position: absolute; left: 15%; top: 32%; width: 2%; min-width: 3px; height: 32%; border-radius: 2px; background: #e9ede6; animation: compo-35369267-glisser-cv linear both; animation-timeline: view(); animation-range: entry 20% cover 45%; }
+.compo-35369267 .cv-couteau { position: absolute; right: 15%; top: 32%; width: 2.8%; min-width: 4px; height: 32%; border-radius: 38% 38% 2px 2px; background: #e9ede6; animation: compo-35369267-glisser-cv-d linear both; animation-timeline: view(); animation-range: entry 22% cover 46%; }
+.compo-35369267 .cv-verre { position: absolute; left: 64%; top: 10%; width: 11%; aspect-ratio: 1; border-radius: 50%; border: 2px solid rgba(247,242,230,.5); animation: compo-35369267-poser-cv linear both; animation-timeline: view(); animation-range: entry 30% cover 50%; }
+.compo-35369267 .cv-serviette { position: absolute; left: 13%; top: 73%; width: 15%; aspect-ratio: 1.15; background: rgba(247,242,230,.2); border: 1px solid rgba(247,242,230,.28); animation: compo-35369267-poser-cv linear both; animation-timeline: view(); animation-range: entry 35% cover 55%; }
+@keyframes compo-35369267-poser-cv { from { opacity: 0; transform: translateY(12px) scale(.94); } to { opacity: 1; transform: none; } }
+@keyframes compo-35369267-glisser-cv { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
+@keyframes compo-35369267-glisser-cv-d { from { opacity: 0; transform: translateX(18px); } to { opacity: 1; transform: none; } }
+@media (min-width:52rem) { .compo-35369267 { grid-template-columns: 1fr 1fr; column-gap: 3rem; align-items: center; }
+.compo-35369267 .couvert-texte { grid-column: 1; }
+.compo-35369267 .couvert-plateau { grid-column: 2; } }
+@media (prefers-reduced-motion:reduce) { .compo-35369267 .cv-assiette, .compo-35369267 .cv-fourchette, .compo-35369267 .cv-couteau, .compo-35369267 .cv-verre, .compo-35369267 .cv-serviette { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-35369267, .compo-35369267 *, .compo-35369267 *::before, .compo-35369267 *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-35369267, .compo-35369267 *, .compo-35369267 *::before, .compo-35369267 *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body data-ambiance="lenis scroll-progress">
+<header class="site-header">
+<p class="bandeau">Maquette non officielle, à valider par la maison.</p>
+<div class="wrap">
+<a class="brand" href="index.html">Le Lieutades</a>
+<nav aria-label="Principal"><ul class="menu">
+<li><a href="index.html">Accueil</a></li>
+<li><a href="la-maison.html" aria-current="page">La maison</a></li>
+<li><a href="la-table.html">La table</a></li>
+</ul></nav>
+<div class="header-actions"><a class="btn" href="reserver.html">Réserver une table</a></div>
+</div>
+</header>
+<main>
+<section class="page-head"><div class="wrap"><h1>La maison</h1><p class="lede">Le Lieutades est une table portugaise à Gentilly. Des murs de chaux, des carreaux jusqu&#x27;à mi-hauteur, une lumière franche, et des plats qu&#x27;on pose au centre.</p></div></section>
+
+<section class="compo compo-59aa9e9b" id="porte">
+<div class="porte-texte"><h2>On pousse la porte</h2><p>Derrière, une salle claire et une table déjà chargée. Le repas commence avant de s'asseoir.</p></div><figure class="porte"><img src="images/table.svg" alt="Plats posés au centre d&#x27;une table, vus de dessus" width="1280" height="854" loading="lazy"><span class="battant battant-g" aria-hidden="true"></span><span class="battant battant-d" aria-hidden="true"></span></figure><p class="porte-note"><a href="la-table.html">Voir ce qui se pose au centre</a></p>
+</section>
+
+<div class="chapitres">
+<article id="chaux"><figure><img src="images/azulejo.svg" alt="Azulejo" width="960" height="1280" loading="lazy"></figure><div class="texte"><h2>Le blanc et le bleu</h2><p>Les murs sont à la chaux, blancs et mats. Les carreaux montent jusqu&#x27;à mi-hauteur, bleu-vert, et font tout le dessin de la salle.</p><ul class="list"><li>Chaux blanche sur les murs</li><li>Carreaux bleu-vert jusqu&#x27;à mi-hauteur</li><li>Terre cuite sous les plats</li></ul></div></article>
+<article id="lumiere"><figure><img src="images/lumiere.svg" alt="Lumiere" width="1280" height="853" loading="lazy"></figure><div class="texte"><h2>La lumière de la rue</h2><p>La salle prend le jour de la rue. Le matin, tout est blanc. Le soir, les mêmes murs deviennent chauds.</p><ul class="list"><li>Le jour vient de la rue</li><li>Des murs qui changent avec l&#x27;heure</li></ul></div></article>
+<article id="gestes"><figure><img src="images/matieres.svg" alt="Matieres" width="1280" height="720" loading="lazy"></figure><div class="texte"><h2>Les gestes du service</h2><p>Poser les plats au centre, remplir les verres, repasser un plat qu&#x27;on n&#x27;a pas fini. Le service se voit à peine.</p><ul class="list"><li>Les plats posés au centre</li><li>Le verre rempli sans qu&#x27;on demande</li></ul></div></article>
+</div>
+
+<section class="compo compo-35369267" id="couvert">
+<div class="couvert-texte"><h2>Une place devant vous</h2><p>On dresse une assiette, deux couverts, un verre. Ce qui compte arrive ensuite, au milieu de la table.</p><p class="couvert-lien"><a href="la-table.html">Comment se partage la table</a></p></div><div class="couvert-plateau" aria-hidden="true"><span class="cv-serviette"></span><span class="cv-fourchette"></span><span class="cv-assiette"></span><span class="cv-couteau"></span><span class="cv-verre"></span></div>
+</section>
+
+<section class="section"><div class="wrap">
+<div class="section-head"><h2>Avant de pousser la porte</h2></div>
+<div class="questions"><details><summary>Pourquoi si peu de décoration ?</summary><p>Les murs sont blancs, les carreaux font le dessin. Les photos sont accrochées comme des carreaux, avec un filet et une large marge, et rien d&#x27;autre.</p></details><details><summary>Peut-on venir à plusieurs ?</summary><p>Oui. Indiquez seulement le nombre de personnes dans la demande de table.</p></details><details><summary>Comment réserver ?</summary><p>Par la page Réserver : la date, l&#x27;heure, le nombre de personnes et vos coordonnées.</p></details></div>
+</div></section>
+
+<section class="cta"><div class="wrap"><h2>Venez à plusieurs</h2><p>La table est faite pour les familles et les bandes d&#x27;amis. Une date, un nombre de personnes, et la maison vous répond.</p><a class="btn" href="reserver.html">Réserver une table</a></div></section>
+</main>
+<footer class="site-footer nuit"><div class="wrap">
+<p class="brand">Le Lieutades</p>
+<ul><li>Gentilly</li></ul><ul><li><a href="index.html">Accueil</a></li><li><a href="la-maison.html">La maison</a></li><li><a href="la-table.html">La table</a></li><li><a href="reserver.html">Réserver</a></li></ul><ul><li><a href="https://pixabay.com">Photos : Pixabay</a></li></ul>
+</div></footer>
+</body>
+</html>

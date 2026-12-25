@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Demander une table au Lieutades à Gentilly : la date, l&#x27;heure et le nombre de personnes. Maquette non officielle, à valider par la maison.">
+<title>Réserver · Le Lieutades</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script src="kit.js" defer></script>
+<link rel="stylesheet" href="biblio/bouton-cadre.css">
+<script type="module" src="biblio/pose.js"></script>
+<style>
+.compo-8a91dfc8 { padding: 3rem 0 3.5rem; }
+.compo-8a91dfc8 .mur { position: relative; background: #2f6b6b; background-image: repeating-linear-gradient(90deg,transparent 0 46px,rgba(232,241,236,.35) 46px 48px),repeating-linear-gradient(0deg,transparent 0 46px,rgba(232,241,236,.35) 46px 48px); padding: clamp(2.5rem,9vw,5rem) 1rem; display: flex; justify-content: center; align-items: center; }
+.compo-8a91dfc8 .carreau { position: absolute; inset: 0; background: repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 46px,transparent 46px 48px); animation: compo-8a91dfc8-carreau-luit linear both; animation-timeline: view(); animation-range: entry 5% cover 60%; }
+.compo-8a91dfc8 .plaque { position: relative; background: #f7f2e6; border: 1px solid rgba(0,0,0,.18); padding: clamp(1.4rem,5vw,2.4rem) clamp(1.2rem,6vw,3rem); text-align: center; max-width: 22rem; box-shadow: 0 14px 30px rgba(0,0,0,.22); animation: compo-8a91dfc8-plaque-pose linear both; animation-timeline: view(); animation-range: entry 10% cover 40%; }
+.compo-8a91dfc8 .plaque h2 { font-family: var(--titre); font-size: clamp(1.5rem,5vw,2.1rem); letter-spacing: -.01em; margin: 0 0 .3rem; color: #1f3b3d; }
+.compo-8a91dfc8 .plaque .ville { font-family: var(--titre); font-size: clamp(1.9rem,7vw,2.8rem); line-height: 1; letter-spacing: -.03em; margin: 0 0 .5rem; color: #a94a2d; }
+.compo-8a91dfc8 .plaque .bas { margin: 0; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: #4d6a68; }
+.compo-8a91dfc8 .adresse-note { margin: 1.1rem 0 0; font-size: .92rem; color: var(--doux); max-width: 46ch; }
+@keyframes compo-8a91dfc8-carreau-luit { from { opacity: 0; } to { opacity: 1; } }
+@keyframes compo-8a91dfc8-plaque-pose { from { opacity: 0; transform: translateY(-14px) rotate(-1.4deg); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion:reduce) { .compo-8a91dfc8 .carreau, .compo-8a91dfc8 .plaque { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-8a91dfc8, .compo-8a91dfc8 *, .compo-8a91dfc8 *::before, .compo-8a91dfc8 *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-8a91dfc8, .compo-8a91dfc8 *, .compo-8a91dfc8 *::before, .compo-8a91dfc8 *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body data-ambiance="lenis scroll-progress">
+<header class="site-header">
+<p class="bandeau">Maquette non officielle, à valider par la maison.</p>
+<div class="wrap">
+<a class="brand" href="index.html">Le Lieutades</a>
+<nav aria-label="Principal"><ul class="menu">
+<li><a href="index.html">Accueil</a></li>
+<li><a href="la-maison.html">La maison</a></li>
+<li><a href="la-table.html">La table</a></li>
+</ul></nav>
+<div class="header-actions"><a class="btn" href="reserver.html">Réserver une table</a></div>
+</div>
+</header>
+<main>
+<section class="page-head"><div class="wrap"><h1>Réserver</h1><p class="lede">Dites-nous quand vous venez et combien vous êtes. La maison vous répond pour confirmer la table.</p></div></section>
+
+<section class="section nuit" id="devis"><div class="wrap duo-form"><div><h2>Demander une table</h2><p>Trois étapes, deux minutes. La première ne demande rien à écrire.</p></div>
+<form class="form etapes" data-envoi="__API_URL__/api/contact">
+<fieldset data-etape="La table"><legend>Combien de personnes venez-vous ?</legend><div class="choix" data-requis><label><input type="checkbox" name="la_table" value="2 personnes">2 personnes</label><label><input type="checkbox" name="la_table" value="3 à 4 personnes">3 à 4 personnes</label><label><input type="checkbox" name="la_table" value="5 à 6 personnes">5 à 6 personnes</label><label><input type="checkbox" name="la_table" value="7 personnes et plus">7 personnes et plus</label></div></fieldset>
+<fieldset data-etape="Le jour"><legend>Quand voulez-vous venir ?</legend><div class="paire"><label>Date souhaitée<input type="date" name="date"></label><label>Heure souhaitée<input type="text" name="heure_souhaitee"></label></div></fieldset>
+<fieldset data-etape="Vos coordonnées"><legend>Où peut-on vous joindre ?</legend><div class="paire"><label>Nom<input type="text" name="name" autocomplete="name" required></label><label>Téléphone<input type="tel" name="telephone" autocomplete="tel"></label></div>
+<label>E-mail<input type="email" name="email" autocomplete="email" required></label></fieldset>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Envoyer la demande de table</button>
+</form>
+</div></section>
+
+<section class="compo compo-8a91dfc8" id="adresse">
+<div class="mur"><span class="carreau" aria-hidden="true"></span><div class="plaque"><h2>Le Lieutades</h2><p class="ville">Gentilly</p><p class="bas">Restaurant portugais, table à partager</p></div></div><p class="adresse-note">L'adresse exacte et le téléphone seront ajoutés par la maison. Cette page est une maquette.</p>
+</section>
+
+<section class="section"><div class="wrap">
+<div class="section-head"><h2>Avant d&#x27;envoyer</h2></div>
+<div class="questions"><details><summary>Que se passe-t-il après l&#x27;envoi ?</summary><p>La maison lit votre demande et vous répond pour confirmer la table. Rien n&#x27;est réservé tant que vous n&#x27;avez pas cette réponse.</p></details><details><summary>Et si nous sommes nombreux ?</summary><p>Choisissez « 7 personnes et plus » et indiquez le nombre exact dans le message. La table sera préparée en conséquence.</p></details></div>
+</div></section>
+</main>
+<footer class="site-footer nuit"><div class="wrap">
+<p class="brand">Le Lieutades</p>
+<ul><li>Gentilly</li></ul><ul><li><a href="index.html">Accueil</a></li><li><a href="la-maison.html">La maison</a></li><li><a href="la-table.html">La table</a></li><li><a href="reserver.html">Réserver</a></li></ul><ul><li><a href="https://pixabay.com">Photos : Pixabay</a></li></ul>
+</div></footer>
+</body>
+</html>
