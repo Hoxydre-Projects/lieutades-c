@@ -58,14 +58,14 @@
     {
      "type": "scene",
      "ancre": "table-servie",
-     "html": "<div class=\"plateau\" aria-hidden=\"true\"></div><div class=\"entree\"><h1>Table portugaise à Gentilly</h1><p>Une maison du sud parisien où l’on vient à plusieurs, et où les plats passent de main en main.</p><a class=\"btn\" href=\"reserver.html\">Réserver une table</a></div><div class=\"assiettes\"><p class=\"assiette\">On rapproche les chaises.</p><p class=\"assiette\">Les plats arrivent ensemble.</p><p class=\"assiette\">La carafe fait le tour.</p><p class=\"suite\"><a href=\"la-table.html\">Voir la table</a></p></div>",
-     "css": "&{--carreau:#2f6b70;--craie:#f8f5ec;position:relative;overflow:clip;background:var(--fond);padding:clamp(2.6rem,7vw,4.5rem) clamp(1.1rem,4vw,2.5rem) clamp(3rem,7vw,5rem)}.plateau{position:absolute;inset:34% -28% -14%;z-index:0;background-color:#e4ede7;background-image:linear-gradient(to right,rgba(47,107,112,.26) 1.5px,transparent 1.5px),linear-gradient(to bottom,rgba(47,107,112,.26) 1.5px,transparent 1.5px);background-size:42px 42px;transform-origin:50% 0;-webkit-mask-image:radial-gradient(130% 92% at 50% 36%,#000 50%,transparent 100%);mask-image:radial-gradient(130% 92% at 50% 36%,#000 50%,transparent 100%);animation:dresser linear both;animation-timeline:view();animation-range:entry 0% cover 46%}@keyframes dresser{from{transform:perspective(760px) rotateX(58deg);opacity:.4}to{transform:perspective(760px) rotateX(16deg);opacity:1}}.entree{position:relative;z-index:1;max-width:34rem}.entree h1{font-family:var(--titre);font-size:clamp(2.4rem,8.6vw,4.4rem);line-height:.97;letter-spacing:-.025em;margin:0 0 1.1rem;color:var(--texte);max-width:11ch}.entree p{margin:0 0 1.7rem;max-width:30ch;font-size:1.05rem;line-height:1.45;color:var(--texte)}.assiettes{position:relative;z-index:1;margin-top:clamp(3rem,12vw,7rem);display:grid;gap:.55rem;justify-items:start}.assiette{width:fit-content;max-width:22ch;margin:0;padding:.62rem 1.05rem;border-radius:999px;background:var(--craie);border:1.5px solid #2f6b70;color:#1d474b;font-size:.94rem;line-height:1.3;box-shadow:0 6px 0 -3px rgba(47,107,112,.18);animation:poser linear both;animation-timeline:view();animation-range:entry 12% cover 40%}.assiette:nth-child(1){animation-range:entry 6% cover 30%}.assiette:nth-child(2){margin-left:12%;animation-range:entry 16% cover 34%}.assiette:nth-child(3){margin-left:4%;animation-range:entry 26% cover 40%}@keyframes poser{from{opacity:0;transform:translateY(-1.6rem) rotate(-3deg)}}.suite{margin:.9rem 0 0}.suite a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:2px}@media (min-width:52rem){&{padding:clamp(4rem,9vw,6.5rem) clamp(2rem,5vw,4rem)}.plateau{inset:26% -12% -18%}.assiettes{grid-template-columns:1fr 1fr;margin-top:clamp(4rem,9vw,8rem);justify-items:start}.assiette:nth-child(1){grid-column:1}.assiette:nth-child(2){grid-column:2;margin-left:0;justify-self:end}.assiette:nth-child(3){grid-column:1}.suite{grid-column:2;justify-self:end}}"
+     "html": "<div class=\"entree\"><h1>Table portugaise à Gentilly</h1><p>Une maison du sud parisien où l’on vient à plusieurs, et où les plats passent de main en main.</p><a class=\"btn\" href=\"reserver.html\">Réserver une table</a></div><div class=\"table\"><p class=\"assiette a1\">On rapproche les chaises.</p><p class=\"assiette a2\">Les plats arrivent ensemble.</p><p class=\"assiette a3\">La carafe fait le tour.</p><p class=\"suite\"><a href=\"la-table.html\">Voir la table</a></p></div>",
+     "css": "&{position:relative;overflow:clip;background:var(--fond);padding:clamp(2.4rem,6vw,3.6rem) 0 clamp(2.6rem,7vw,4.5rem)}.entree{padding:0 clamp(1.1rem,5vw,3.5rem);max-width:46rem}h1{font-family:var(--titre);font-size:clamp(2.3rem,7.4vw,4.4rem);line-height:.96;letter-spacing:-.025em;margin:0 0 1rem;max-width:13ch;color:var(--texte)}.entree p{margin:0 0 1.6rem;max-width:33ch;font-size:1.05rem;line-height:1.45;color:var(--texte)}.table{position:relative;margin:clamp(1.8rem,4.5vw,3rem) 0 0;min-height:max(27rem,62vh);display:grid;place-items:center;align-content:center;gap:clamp(.5rem,1.8vw,1rem);padding:clamp(1.7rem,5vw,3.2rem) clamp(1rem,4vw,3.5rem);background-color:#e3ece6;background-image:linear-gradient(to right,rgba(47,107,112,.3) 2px,transparent 2px),linear-gradient(to bottom,rgba(47,107,112,.3) 2px,transparent 2px);background-size:clamp(46px,6vw,80px) clamp(46px,6vw,80px);border-block:2px solid #2f6b70;animation:etale linear both;animation-timeline:view();animation-range:entry 0% cover 32%}@keyframes etale{from{opacity:.55;transform:scale(.97)}to{opacity:1;transform:none}}.assiette{display:grid;place-items:center;width:clamp(8.5rem,56vw,14rem);aspect-ratio:1;border-radius:50%;margin:0;padding:1.2rem;text-align:center;background:#fbf7ec;border:2px solid var(--accent);box-shadow:inset 0 0 0 7px #fbf7ec,inset 0 0 0 8.5px rgba(47,107,112,.45),0 .6rem 0 -.25rem rgba(47,107,112,.2);color:#16383b;font-size:clamp(.9rem,3.3vw,1.02rem);line-height:1.28;animation:poser linear both;animation-timeline:view();animation-range:entry 6% cover 32%}.a1{justify-self:start;margin-left:clamp(0px,4vw,3rem)}.a2{justify-self:end;margin-right:clamp(0px,4vw,4rem);animation-range:entry 14% cover 36%}.a3{justify-self:start;margin-left:clamp(0px,13vw,12rem);animation-range:entry 22% cover 40%}@keyframes poser{from{opacity:0;transform:translateY(-2rem) scale(.84) rotate(-3deg)}to{opacity:1;transform:none}}.suite{justify-self:end;margin:.4rem 0 0;padding-right:clamp(0px,4vw,3rem);animation:poser linear both;animation-timeline:view();animation-range:entry 28% cover 44%}.suite a{color:#17484c;font-weight:600;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}@media (min-width:52rem){&{padding:clamp(3.2rem,6vw,5rem) 0 clamp(4rem,7vw,6rem)}.table{grid-template-columns:repeat(3,1fr);column-gap:clamp(1rem,2.5vw,2.5rem)}.assiette{width:clamp(11rem,19vw,17rem);font-size:1.03rem;padding:1.4rem}.a1{justify-self:center;margin:0 0 clamp(2rem,5vw,4rem)}.a2{justify-self:center;margin:0}.a3{justify-self:center;margin:clamp(2rem,5vw,4rem) 0 0}.suite{grid-column:1/-1;align-self:end;margin-top:1rem}}@media (prefers-reduced-motion:reduce){.table,.assiette,.suite{animation:none}}"
     },
     {
      "type": "scene",
      "ancre": "trois-gestes",
-     "html": "<h2>Trois gestes, la même table</h2><p class=\"chapeau\">Ici, rien ne se commande seul. On tend, on verse, on attend que le plat arrive au centre.</p><div class=\"panneaux\"><figure><img data-photo=\"matieres\" alt=\"Assiettes blanches et couverts posés droits sur une nappe\"><figcaption>La table se pose, puis on s’assoit.</figcaption></figure><figure><img data-photo=\"geste\" alt=\"Plat partagé servi à même la table, assiettes à côté\"><figcaption>Les plats arrivent entiers, au milieu.</figcaption></figure><figure><img data-photo=\"table\" alt=\"Table de restaurant vue du dessus, plusieurs mains et assiettes\"><figcaption>La carafe fait le tour, sans qu’on la demande.</figcaption></figure></div><p class=\"fin\">Un lieu pensé pour les tablées, pas pour les repas tête à tête. <a href=\"la-table.html\">Ce qu’on partage ici</a></p>",
-     "css": "&{background:#bd7d58;color:#1a0f09;padding:clamp(2.8rem,7vw,5rem) clamp(1.1rem,4vw,2.5rem);border-block:1px solid rgba(26,15,9,.22)}h2{font-family:var(--titre);font-size:clamp(1.9rem,6.4vw,3.1rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 1rem;max-width:16ch;color:#1a0f09}.chapeau{margin:0 0 clamp(2rem,5vw,3rem);max-width:40ch;font-size:1.02rem;line-height:1.45;color:#1a0f09}.panneaux{display:grid;gap:clamp(1.6rem,4vw,2.4rem)}figure{margin:0;background:#f8f5ec;padding:.75rem .75rem 0;border:1.5px solid #22150f;box-shadow:9px 9px 0 0 rgba(26,15,9,.85);transform:rotate(-1.2deg)}figure:nth-child(2){transform:rotate(1deg);margin-left:clamp(0px,6vw,3rem)}figure:nth-child(3){transform:rotate(-.6deg)}figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}figcaption{padding:.8rem .2rem .95rem;font-size:.88rem;line-height:1.3;color:#33200f}.fin{margin:clamp(2.2rem,5vw,3rem) 0 0;max-width:40ch;font-size:1rem;line-height:1.45;color:#1a0f09}.fin a{color:#1a0f09;font-weight:700;text-decoration:none;border-bottom:2px solid #1a0f09;padding-bottom:1px}@media (min-width:52rem){&{padding:clamp(4rem,8vw,6rem) clamp(2rem,5vw,4rem)}.panneaux{grid-template-columns:1.15fr 1fr;align-items:start}figure:nth-child(1){grid-row:span 2;transform:rotate(-1.4deg)}figure:nth-child(2){transform:rotate(1.4deg);margin-left:0}figure:nth-child(3){grid-column:2;transform:rotate(-.8deg);margin-right:2rem}}"
+     "html": "<h2>Trois gestes, la même table</h2><p class=\"chapeau\">Ici, rien ne se commande seul. On tend, on verse, on attend que le plat arrive au centre.</p><div class=\"panneaux\"><figure><img data-photo=\"matieres\" alt=\"Assiettes blanches et couverts posés droits sur une nappe\"><figcaption>La table se pose, puis on s’assoit.</figcaption></figure><figure><img data-photo=\"plats\" alt=\"Plats posés au centre d’une table chargée\"><figcaption>Les plats arrivent entiers, au milieu.</figcaption></figure><figure><img data-photo=\"carafe\" alt=\"Carafe et verres sur une table de restaurant\"><figcaption>La carafe fait le tour, sans qu’on la demande.</figcaption></figure></div><p class=\"fin\">Un lieu pensé pour les tablées, pas pour les repas tête à tête. <a href=\"la-table.html\">Ce qu’on partage ici</a></p>",
+     "css": "&{background:#bd7d58;color:#1a0f09;padding:clamp(2.8rem,7vw,5rem) clamp(1.1rem,4vw,2.5rem);border-block:1px solid rgba(26,15,9,.22)}h2{font-family:var(--titre);font-size:clamp(1.9rem,6.4vw,3.1rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 1rem;max-width:16ch;color:#1a0f09}.chapeau{margin:0 0 clamp(2rem,5vw,3rem);max-width:40ch;font-size:1.02rem;line-height:1.45;color:#1a0f09}.panneaux{display:grid;gap:clamp(1.4rem,3.5vw,2rem)}figure{margin:0;display:grid;grid-template-rows:auto 1fr;background:#f8f5ec;padding:.7rem .7rem 0;border:1.5px solid #22150f;box-shadow:7px 7px 0 0 rgba(26,15,9,.85)}figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}figcaption{padding:.75rem .15rem .9rem;font-size:.88rem;line-height:1.3;color:#33200f}.fin{margin:clamp(2.2rem,5vw,3rem) 0 0;max-width:40ch;font-size:1rem;line-height:1.45;color:#1a0f09}.fin a{color:#1a0f09;font-weight:700;text-decoration:none;border-bottom:2px solid #1a0f09;padding-bottom:1px}@media (min-width:52rem){&{padding:clamp(4rem,8vw,6rem) clamp(2rem,5vw,4rem)}.panneaux{grid-template-columns:repeat(3,1fr);gap:clamp(1.6rem,2.6vw,2.4rem);align-items:start}}"
     },
     {
      "type": "scene",
@@ -88,19 +88,19 @@
      "elements": [
       {
        "titre": "Les plats au centre",
-       "texte": "Chacun se sert, la main passe. Personne n’attend son assiette."
-      },
-      {
-       "titre": "Pas de menu enfant à part",
-       "texte": "Les plus jeunes mangent comme les autres, en plus petit si besoin.",
+       "texte": "Chacun se sert, la main passe. Personne n’attend son assiette.",
        "action": {
         "texte": "Voir la table",
         "lien": "la-table.html"
        }
       },
       {
-       "titre": "On reste après le dessert",
-       "texte": "Le café arrive, la conversation continue. La table n’est pas rendue tout de suite."
+       "titre": "La carafe fait le tour",
+       "texte": "Elle passe de verre en verre, sans qu’on la demande."
+      },
+      {
+       "titre": "La table se prépare pour les groupes",
+       "texte": "On rapproche les tables pour les familles et les bandes d’amis."
       }
      ],
      "ancre": "habitudes"
@@ -172,22 +172,22 @@
     {
      "type": "scene",
      "ancre": "porte",
-     "html": "<div class=\"porte-texte\"><h2>On pousse la porte</h2><p>Derrière, une salle claire et une table déjà chargée. Le repas commence avant de s'asseoir.</p></div><figure class=\"porte\"><img data-photo=\"table\" alt=\"Plats posés au centre d'une table, vus de dessus\"><span class=\"battant battant-g\" aria-hidden=\"true\"></span><span class=\"battant battant-d\" aria-hidden=\"true\"></span></figure><p class=\"porte-note\"><a href=\"la-table.html\">Voir ce qui se pose au centre</a></p>",
-     "css": "&{padding:3.5rem 0 4.5rem;display:grid;gap:1.4rem}\n.porte-texte h2{font-family:var(--titre);font-size:clamp(2.1rem,8vw,4rem);line-height:.92;letter-spacing:-.03em;margin:0 0 .7rem;max-width:12ch}\n.porte-texte p{margin:0;max-width:36ch;color:var(--doux)}\n.porte{position:relative;margin:0;overflow:hidden;aspect-ratio:5/4;background:var(--fond-2);border:1px solid var(--ligne)}\n.porte img{display:block;width:100%;height:100%;object-fit:cover}\n.battant{position:absolute;top:0;bottom:0;width:51%;background:var(--accent)}\n.battant-g{left:0;transform:translateX(-101%);animation:battant-g linear both;animation-timeline:view();animation-range:entry 5% cover 45%}\n.battant-d{right:0;transform:translateX(101%);animation:battant-d linear both;animation-timeline:view();animation-range:entry 5% cover 45%}\n.porte-note{margin:0;font-size:.95rem;color:var(--doux)}\n.porte-note a{color:var(--accent);font-weight:600;text-underline-offset:.25em}\n@keyframes battant-g{from{transform:translateX(0)}to{transform:translateX(-101%)}}\n@keyframes battant-d{from{transform:translateX(0)}to{transform:translateX(101%)}}\n@media (min-width:52rem){&{grid-template-columns:1fr 1.3fr;column-gap:3rem;align-items:center}.porte-texte{grid-column:1}.porte{grid-column:2;grid-row:1/span 2}.porte-note{grid-column:1}}\n@media (prefers-reduced-motion:reduce){.battant{animation:none}}"
+     "html": "<div class=\"porte-texte\"><h2>On pousse la porte</h2><p>Derrière, une salle claire et une table déjà chargée. Le repas commence avant de s’asseoir.</p></div><figure class=\"porte\"><img data-photo=\"salle\" alt=\"Salle claire d’un restaurant, tables dressées et chaises rangées\"><span class=\"battant battant-g\" aria-hidden=\"true\"></span><span class=\"battant battant-d\" aria-hidden=\"true\"></span></figure><p class=\"porte-note\"><a href=\"la-table.html\">Voir ce qui se pose au centre</a></p>",
+     "css": "&{padding:3.5rem 0 4.5rem;display:grid;gap:1.4rem}.porte-texte h2{font-family:var(--titre);font-size:clamp(2.1rem,8vw,4rem);line-height:.92;letter-spacing:-.03em;margin:0 0 .7rem;max-width:12ch}.porte-texte p{margin:0;max-width:36ch;color:var(--doux)}.porte{position:relative;margin:0;overflow:hidden;aspect-ratio:5/4;background:var(--fond-2);border:1px solid var(--ligne)}.porte img{display:block;width:100%;height:100%;object-fit:cover}.battant{position:absolute;top:0;bottom:0;width:51%;background:var(--accent)}.battant-g{left:0;transform:translateX(-101%);animation:battant-g linear both;animation-timeline:view();animation-range:entry 5% cover 45%}.battant-d{right:0;transform:translateX(101%);animation:battant-d linear both;animation-timeline:view();animation-range:entry 5% cover 45%}.porte-note{margin:0;font-size:.95rem;color:var(--doux)}.porte-note a{color:var(--accent);font-weight:600;text-underline-offset:.25em}@keyframes battant-g{from{transform:translateX(0)}to{transform:translateX(-101%)}}@keyframes battant-d{from{transform:translateX(0)}to{transform:translateX(101%)}}@media (min-width:52rem){&{grid-template-columns:1fr 1.3fr;column-gap:3rem;align-items:center}.porte-texte{grid-column:1}.porte{grid-column:2;grid-row:1/span 2}.porte-note{grid-column:1}}@media (prefers-reduced-motion:reduce){.battant{animation:none}}",
+     "photo": "salle"
     },
     {
      "type": "chapitres",
      "elements": [
       {
        "ancre": "chaux",
-       "titre": "Le blanc et le bleu",
-       "texte": "Les murs sont à la chaux, blancs et mats. Les carreaux montent jusqu'à mi-hauteur, bleu-vert, et font tout le dessin de la salle.",
+       "titre": "Le blanc et le bleu profond",
+       "texte": "Les murs sont à la chaux, blancs et mats. Les carreaux montent jusqu’à mi-hauteur, bleu profond et filet doré, et font tout le dessin de la salle.",
        "points": [
         "Chaux blanche sur les murs",
-        "Carreaux bleu-vert jusqu'à mi-hauteur",
-        "Terre cuite sous les plats"
+        "Carreaux bleu profond et filet doré"
        ],
-       "photo": "azulejo"
+       "photo": "carreaux"
       },
       {
        "ancre": "lumiere",
@@ -195,19 +195,20 @@
        "texte": "La salle prend le jour de la rue. Le matin, tout est blanc. Le soir, les mêmes murs deviennent chauds.",
        "points": [
         "Le jour vient de la rue",
-        "Des murs qui changent avec l'heure"
+        "Des murs qui changent avec l’heure"
        ],
        "photo": "lumiere"
       },
       {
        "ancre": "gestes",
-       "titre": "Les gestes du service",
-       "texte": "Poser les plats au centre, remplir les verres, repasser un plat qu'on n'a pas fini. Le service se voit à peine.",
+       "titre": "La terre cuite et les gestes",
+       "texte": "Le sol est en terre cuite, sous les tables. Les plats se posent au centre, les verres se remplissent, un plat repasse. Le service se voit à peine.",
        "points": [
+        "La terre cuite sous les tables",
         "Les plats posés au centre",
-        "Le verre rempli sans qu'on demande"
+        "Le verre rempli sans qu’on demande"
        ],
-       "photo": "matieres"
+       "photo": "terre"
       }
      ]
     },
@@ -255,7 +256,7 @@
      "type": "entete",
      "titre": "La table",
      "texte": "Au Portugal, les plats ne sont pas posés devant chacun. Ils arrivent au centre, font le tour, et reviennent. On se sert, on repasse, on reste.",
-     "photo": "table"
+     "photo": "plat"
     },
     {
      "type": "scene",
@@ -266,8 +267,8 @@
     {
      "type": "scene",
      "ancre": "serve-se",
-     "html": "<p class=\"mot\">Serve-se</p><div class=\"piste\" aria-hidden=\"true\"><span class=\"jeton\"></span></div><div class=\"servir-texte\"><h2>Les plats font le tour</h2><p>« Serve-se » veut dire : prends, sers-toi, passe-le. Ici, personne ne sert personne. C'est le plat qui se déplace.</p><p>Il revient presque vide. C'est le meilleur signe de la soirée.</p></div>",
-     "css": "&{padding:4rem 0 4.5rem;overflow:hidden}\n.mot{font-family:var(--titre);font-size:clamp(3.4rem,15vw,8rem);line-height:.86;letter-spacing:-.045em;margin:0 0 1.2rem;color:var(--accent);text-transform:lowercase;animation:mot-mot linear both;animation-timeline:view();animation-range:entry 10% cover 50%}\n.piste{position:relative;height:2px;margin:0 0 1.8rem;background:repeating-linear-gradient(90deg,var(--ligne) 0 8px,transparent 8px 16px)}\n.jeton{position:absolute;top:-9px;left:0;width:20px;height:20px;border-radius:50%;background:var(--texte);animation:jeton-tour linear both;animation-timeline:view();animation-range:entry 20% cover 60%}\n.servir-texte h2{font-family:var(--titre);font-size:clamp(1.7rem,5.5vw,2.6rem);line-height:1;letter-spacing:-.02em;margin:0 0 .7rem}\n.servir-texte p{margin:0 0 .9rem;max-width:46ch;color:var(--doux)}\n.servir-texte p:last-child{margin:0;color:var(--texte);font-weight:600}\n@keyframes mot-mot{from{opacity:0;transform:translateX(-6%)}to{opacity:1;transform:none}}\n@keyframes jeton-tour{from{left:0}to{left:calc(100% - 20px)}}\n@media (min-width:52rem){&{display:grid;grid-template-columns:.9fr 1.4fr;column-gap:3rem;align-items:center}.mot{grid-column:1;margin:0}.piste{grid-column:2;align-self:start}.servir-texte{grid-column:2}}\n@media (prefers-reduced-motion:reduce){.mot,.jeton{animation:none}}"
+     "html": "<div class=\"bande\"><p class=\"mot\">Serve-se</p></div><div class=\"servir-texte\"><h2>Les plats font le tour</h2><p>« Serve-se » veut dire : prends, sers-toi, passe-le. Ici, personne ne sert personne. C’est le plat qui se déplace.</p><p>Il revient presque vide. C’est le meilleur signe de la soirée.</p></div>",
+     "css": "&{position:relative;overflow:clip;padding:clamp(2.8rem,7vw,5rem) 0 clamp(3.4rem,7vw,5rem)}&::before{content:\"\";position:absolute;inset:0;z-index:0;background-image:linear-gradient(to right,rgba(47,107,112,.2) 1px,transparent 1px),linear-gradient(to bottom,rgba(47,107,112,.2) 1px,transparent 1px);background-size:clamp(44px,5vw,72px) clamp(44px,5vw,72px);-webkit-mask-image:linear-gradient(to bottom,#000 10%,rgba(0,0,0,.12));mask-image:linear-gradient(to bottom,#000 10%,rgba(0,0,0,.12));pointer-events:none}& > *{position:relative;z-index:1}.bande{padding:0 clamp(1.1rem,4vw,3.5rem)}.mot{font-family:var(--titre);font-size:clamp(3.6rem,17vw,11rem);line-height:.84;letter-spacing:-.05em;margin:0 0 clamp(1.6rem,4vw,2.6rem);color:var(--accent);text-transform:lowercase;animation:mot-mot linear both;animation-timeline:view();animation-range:entry 8% cover 46%}@keyframes mot-mot{from{opacity:0;transform:translateX(-5%)}to{opacity:1;transform:none}}.servir-texte{max-width:52rem;margin:0 clamp(1.1rem,4vw,3.5rem);padding-top:clamp(1.3rem,3vw,2rem);border-top:1px solid var(--ligne)}.servir-texte h2{font-family:var(--titre);font-size:clamp(1.8rem,5.8vw,2.9rem);line-height:1;letter-spacing:-.022em;margin:0 0 .7rem}.servir-texte p{margin:0 0 .9rem;max-width:46ch;color:var(--doux)}.servir-texte p:last-child{margin:0;color:var(--texte);font-weight:600}@media (min-width:52rem){&{padding:clamp(3.6rem,7vw,5.5rem) 0 clamp(4rem,7vw,6rem)}.bande{padding:0 clamp(2rem,5vw,4rem)}.mot{font-size:clamp(7rem,19vw,13rem)}.servir-texte{margin:0 clamp(2rem,5vw,4rem);display:grid;grid-template-columns:1fr 1fr;column-gap:3rem;align-items:start}.servir-texte h2{grid-column:1/-1}}@media (prefers-reduced-motion:reduce){.mot{animation:none}}"
     },
     {
      "type": "texte_photo",
@@ -351,13 +352,14 @@
        ]
       }
      ],
-     "bouton": "Envoyer la demande de table"
+     "bouton": "Envoyer la demande de table",
+     "ancre": "demander"
     },
     {
      "type": "scene",
      "ancre": "adresse",
-     "html": "<div class=\"mur\"><span class=\"carreau\" aria-hidden=\"true\"></span><div class=\"plaque\"><h2>Le Lieutades</h2><p class=\"ville\">Gentilly</p><p class=\"bas\">Restaurant portugais, table à partager</p></div></div><p class=\"adresse-note\">L'adresse exacte et le téléphone seront ajoutés par la maison. Cette page est une maquette.</p>",
-     "css": "&{padding:3rem 0 3.5rem}\n.mur{position:relative;background:#2f6b6b;background-image:repeating-linear-gradient(90deg,transparent 0 46px,rgba(232,241,236,.35) 46px 48px),repeating-linear-gradient(0deg,transparent 0 46px,rgba(232,241,236,.35) 46px 48px);padding:clamp(2.5rem,9vw,5rem) 1rem;display:flex;justify-content:center;align-items:center}\n.carreau{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 46px,transparent 46px 48px);animation:carreau-luit linear both;animation-timeline:view();animation-range:entry 5% cover 60%}\n.plaque{position:relative;background:#f7f2e6;border:1px solid rgba(0,0,0,.18);padding:clamp(1.4rem,5vw,2.4rem) clamp(1.2rem,6vw,3rem);text-align:center;max-width:22rem;box-shadow:0 14px 30px rgba(0,0,0,.22);animation:plaque-pose linear both;animation-timeline:view();animation-range:entry 10% cover 40%}\n.plaque h2{font-family:var(--titre);font-size:clamp(1.5rem,5vw,2.1rem);letter-spacing:-.01em;margin:0 0 .3rem;color:#1f3b3d}\n.plaque .ville{font-family:var(--titre);font-size:clamp(1.9rem,7vw,2.8rem);line-height:1;letter-spacing:-.03em;margin:0 0 .5rem;color:#a94a2d}\n.plaque .bas{margin:0;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#4d6a68}\n.adresse-note{margin:1.1rem 0 0;font-size:.92rem;color:var(--doux);max-width:46ch}\n@keyframes carreau-luit{from{opacity:0}to{opacity:1}}\n@keyframes plaque-pose{from{opacity:0;transform:translateY(-14px) rotate(-1.4deg)}to{opacity:1;transform:none}}\n@media (prefers-reduced-motion:reduce){.carreau,.plaque{animation:none}}"
+     "html": "<h2>La maison, en deux mots</h2><div class=\"carte\"><div class=\"cote\"><p class=\"etiquette\">Où</p><p class=\"fait\"><strong>Gentilly, 94</strong><br>Adresse exacte à confirmer</p><p class=\"etiquette\">Téléphone</p><p class=\"fait\">À venir</p></div><div class=\"cote\"><p class=\"etiquette\">Horaires</p><p class=\"fait\">À confirmer</p><p class=\"etiquette\">Groupes</p><p class=\"fait\">Les tables se rapprochent pour les familles et les bandes d’amis.</p></div></div><div class=\"geste\"><p class=\"geste-mot\">Vous préférez être rappelé ?</p><a class=\"btn\" href=\"#demander\">Être rappelé</a></div>",
+     "css": "&{padding:clamp(2.6rem,6vw,4rem) 0 clamp(3rem,7vw,4.5rem)}h2{font-family:var(--titre);font-size:clamp(1.9rem,6.2vw,3.2rem);line-height:.98;letter-spacing:-.025em;margin:0 0 clamp(1.6rem,4vw,2.4rem);max-width:16ch;color:var(--texte)}.carte{display:grid;gap:0;border:1.5px solid var(--texte);background:var(--fond-2,#f0ece1);animation:ouvrir linear both;animation-timeline:view();animation-range:entry 8% cover 40%}.cote{padding:clamp(1.3rem,4vw,2.2rem);display:grid;gap:.3rem;align-content:start}.cote+.cote{border-top:1.5px solid var(--texte)}.etiquette{margin:0;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--doux)}.fait{margin:0 0 1.1rem;font-size:clamp(1.05rem,3.6vw,1.22rem);line-height:1.35;color:var(--texte);max-width:32ch}.fait:last-child{margin-bottom:0}.fait strong{font-family:var(--titre);font-weight:600}.geste{margin:clamp(1.8rem,4.5vw,2.6rem) 0 0;display:grid;gap:1rem;justify-items:start}.geste-mot{font-family:var(--titre);font-size:clamp(1.5rem,5.2vw,2.3rem);line-height:1;letter-spacing:-.022em;margin:0;max-width:22ch;color:var(--texte)}@keyframes ouvrir{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}@media (min-width:52rem){.carte{grid-template-columns:1fr 1fr}.cote+.cote{border-top:0;border-left:1.5px solid var(--texte)}.geste{grid-auto-flow:column;justify-content:space-between;align-items:center;justify-items:stretch;column-gap:2rem}}@media (prefers-reduced-motion:reduce){.carte{animation:none}}"
     },
     {
      "type": "questions",
@@ -381,14 +383,20 @@
   "images/table.svg (1280 x 854) : barbecue, grill, korean-bbq, beef, meat, dinner, restaurant, table, chopstick, tongs, scissor, cooking, roasted, shared, meal, hand, overhead, indoor, plate, sauce [banque Pixabay : Pexels (Pixabay)]",
   "images/geste.svg (1280 x 853) : pancake, breakfast, brunch, syrup, whipped-cream, blueberry, plate, fork, hand, wooden-table, homemade, dessert, meal, stack, sweet, rustic, closeup, gourmet, cafe, food [banque Pixabay : Pexels (Pixabay)]",
   "images/matieres.svg (1280 x 720) : napkin, napkin-ring, place-setting, table-setting, white, plate, cutlery, fork, knife, elegant, formal, dining, decoration, linen, flower, floral, restaurant, wedding, celebration, closeup [banque Pixabay : RitaE (Pixabay)]",
-  "images/lumiere.svg (1280 x 853) : church, cathedral, architecture, historic, whitewashed, bell-tower, facade, stone, wall, ivy, village, grazalema, cadiz, andalusia, spain, sunset, cloudscape, dramatic-sky, landmark, heritage [banque Pixabay : ELG21 (Pixabay)]"
+  "images/lumiere.svg (1280 x 853) : church, cathedral, architecture, historic, whitewashed, bell-tower, facade, stone, wall, ivy, village, grazalema, cadiz, andalusia, spain, sunset, cloudscape, dramatic-sky, landmark, heritage [banque Pixabay : ELG21 (Pixabay)]",
+  "images/salle.svg (1280 x 853) : dining-table, table-setting, place-setting, plate, bowl, glass, cutlery, napkin, tablecloth, chair, dining-room, meal, restaurant, hospitality, interior, home, sunlight, elegant, gathering, luncheon [banque Pixabay : RealAKP (Pixabay)]",
+  "images/plats.svg (1280 x 853) : fava-bean, bean, sausage, pork, stew, portuguese, cuisine, traditional, dish, meal, bowl, pan, parsley, rustic, savory, homemade, legume, food, table, closeup [banque Pixabay : riquebeze (Pixabay)]",
+  "images/carafe.svg (1280 x 816) : pizza, pepperoni, cheese, wine, carafe, glass, plate, cutlery, fork, knife, napkin, restaurant, italian, cuisine, meal, dinner, food, red, table, served [banque Pixabay : garten-gg (Pixabay)]",
+  "images/plat.svg (1280 x 853) : fava-bean, bean, sausage, pork, stew, portuguese, cuisine, traditional, dish, meal, bowl, pan, parsley, rustic, savory, homemade, legume, food, table, closeup [banque Pixabay : riquebeze (Pixabay)]",
+  "images/terre.svg (1280 x 720) : cat, tabby, pet, feline, domestic, belly, playful, cute, relaxation, rest, lying, floor, tile, terracotta, indoor, whisker, paw, striped, brown, white [banque Pixabay : 4547 (Pixabay)]",
+  "images/carreaux.svg (1280 x 1032) : facade, building, architecture, door, window, blue, tile, azulejo, housefront, ornament, symmetric, historic, residential, exterior, urban, wall, entrance, ceramic, pattern, portugal [banque Pixabay : Pexels (Pixabay)]"
  ],
  "articles": [],
  "pieces": {},
  "pages": {
-  "index.html": "7a0bd23827cabc29",
-  "la-maison.html": "1d7304230e63cb67",
-  "la-table.html": "2b9bc1e04339a972",
-  "reserver.html": "d73247091f2067f9"
+  "index.html": "16bbcea23a45d794",
+  "la-maison.html": "0362cc7c31446290",
+  "la-table.html": "9a35e5aaad4f9ef4",
+  "reserver.html": "9c562e3f8ac31ef6"
  }
 }

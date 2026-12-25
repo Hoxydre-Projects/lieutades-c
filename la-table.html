@@ -37,22 +37,24 @@
 @media (prefers-reduced-motion:reduce) { .compo-61c0dcde .plat-a, .compo-61c0dcde .plat-b, .compo-61c0dcde .plat-c { animation: none; } }
 @media (prefers-reduced-motion: reduce) { .compo-61c0dcde, .compo-61c0dcde *, .compo-61c0dcde *::before, .compo-61c0dcde *::after { animation: none !important; transition: none !important; } }
 @supports not (animation-timeline: view()) { .compo-61c0dcde, .compo-61c0dcde *, .compo-61c0dcde *::before, .compo-61c0dcde *::after { animation: none !important; transition: none !important; } }
-.compo-6358187c { padding: 4rem 0 4.5rem; overflow: hidden; }
-.compo-6358187c .mot { font-family: var(--titre); font-size: clamp(3.4rem,15vw,8rem); line-height: .86; letter-spacing: -.045em; margin: 0 0 1.2rem; color: var(--accent); text-transform: lowercase; animation: compo-6358187c-mot-mot linear both; animation-timeline: view(); animation-range: entry 10% cover 50%; }
-.compo-6358187c .piste { position: relative; height: 2px; margin: 0 0 1.8rem; background: repeating-linear-gradient(90deg,var(--ligne) 0 8px,transparent 8px 16px); }
-.compo-6358187c .jeton { position: absolute; top: -9px; left: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--texte); animation: compo-6358187c-jeton-tour linear both; animation-timeline: view(); animation-range: entry 20% cover 60%; }
-.compo-6358187c .servir-texte h2 { font-family: var(--titre); font-size: clamp(1.7rem,5.5vw,2.6rem); line-height: 1; letter-spacing: -.02em; margin: 0 0 .7rem; }
-.compo-6358187c .servir-texte p { margin: 0 0 .9rem; max-width: 46ch; color: var(--doux); }
-.compo-6358187c .servir-texte p:last-child { margin: 0; color: var(--texte); font-weight: 600; }
-@keyframes compo-6358187c-mot-mot { from { opacity: 0; transform: translateX(-6%); } to { opacity: 1; transform: none; } }
-@keyframes compo-6358187c-jeton-tour { from { left: 0; } to { left: calc(100% - 20px); } }
-@media (min-width:52rem) { .compo-6358187c { display: grid; grid-template-columns: .9fr 1.4fr; column-gap: 3rem; align-items: center; }
-.compo-6358187c .mot { grid-column: 1; margin: 0; }
-.compo-6358187c .piste { grid-column: 2; align-self: start; }
-.compo-6358187c .servir-texte { grid-column: 2; } }
-@media (prefers-reduced-motion:reduce) { .compo-6358187c .mot, .compo-6358187c .jeton { animation: none; } }
-@media (prefers-reduced-motion: reduce) { .compo-6358187c, .compo-6358187c *, .compo-6358187c *::before, .compo-6358187c *::after { animation: none !important; transition: none !important; } }
-@supports not (animation-timeline: view()) { .compo-6358187c, .compo-6358187c *, .compo-6358187c *::before, .compo-6358187c *::after { animation: none !important; transition: none !important; } }
+.compo-aa8778e2 { position: relative; overflow: clip; padding: clamp(2.8rem,7vw,5rem) 0 clamp(3.4rem,7vw,5rem); }
+.compo-aa8778e2::before { content: ""; position: absolute; inset: 0; z-index: 0; background-image: linear-gradient(to right,rgba(47,107,112,.2) 1px,transparent 1px),linear-gradient(to bottom,rgba(47,107,112,.2) 1px,transparent 1px); background-size: clamp(44px,5vw,72px) clamp(44px,5vw,72px); -webkit-mask-image: linear-gradient(to bottom,#000 10%,rgba(0,0,0,.12)); mask-image: linear-gradient(to bottom,#000 10%,rgba(0,0,0,.12)); pointer-events: none; }
+.compo-aa8778e2 > * { position: relative; z-index: 1; }
+.compo-aa8778e2 .bande { padding: 0 clamp(1.1rem,4vw,3.5rem); }
+.compo-aa8778e2 .mot { font-family: var(--titre); font-size: clamp(3.6rem,17vw,11rem); line-height: .84; letter-spacing: -.05em; margin: 0 0 clamp(1.6rem,4vw,2.6rem); color: var(--accent); text-transform: lowercase; animation: compo-aa8778e2-mot-mot linear both; animation-timeline: view(); animation-range: entry 8% cover 46%; }
+@keyframes compo-aa8778e2-mot-mot { from { opacity: 0; transform: translateX(-5%); } to { opacity: 1; transform: none; } }
+.compo-aa8778e2 .servir-texte { max-width: 52rem; margin: 0 clamp(1.1rem,4vw,3.5rem); padding-top: clamp(1.3rem,3vw,2rem); border-top: 1px solid var(--ligne); }
+.compo-aa8778e2 .servir-texte h2 { font-family: var(--titre); font-size: clamp(1.8rem,5.8vw,2.9rem); line-height: 1; letter-spacing: -.022em; margin: 0 0 .7rem; }
+.compo-aa8778e2 .servir-texte p { margin: 0 0 .9rem; max-width: 46ch; color: var(--doux); }
+.compo-aa8778e2 .servir-texte p:last-child { margin: 0; color: var(--texte); font-weight: 600; }
+@media (min-width:52rem) { .compo-aa8778e2 { padding: clamp(3.6rem,7vw,5.5rem) 0 clamp(4rem,7vw,6rem); }
+.compo-aa8778e2 .bande { padding: 0 clamp(2rem,5vw,4rem); }
+.compo-aa8778e2 .mot { font-size: clamp(7rem,19vw,13rem); }
+.compo-aa8778e2 .servir-texte { margin: 0 clamp(2rem,5vw,4rem); display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; align-items: start; }
+.compo-aa8778e2 .servir-texte h2 { grid-column: 1/-1; } }
+@media (prefers-reduced-motion:reduce) { .compo-aa8778e2 .mot { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-aa8778e2, .compo-aa8778e2 *, .compo-aa8778e2 *::before, .compo-aa8778e2 *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-aa8778e2, .compo-aa8778e2 *, .compo-aa8778e2 *::before, .compo-aa8778e2 *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body data-ambiance="lenis scroll-progress">
@@ -69,14 +71,14 @@
 </div>
 </header>
 <main>
-<section class="wrap page-head avec-photo"><div><h1>La table</h1><p class="lede">Au Portugal, les plats ne sont pas posés devant chacun. Ils arrivent au centre, font le tour, et reviennent. On se sert, on repasse, on reste.</p></div><figure><img src="images/table.svg" alt="Table" width="1280" height="854"></figure></section>
+<section class="wrap page-head avec-photo"><div><h1>La table</h1><p class="lede">Au Portugal, les plats ne sont pas posés devant chacun. Ils arrivent au centre, font le tour, et reviennent. On se sert, on repasse, on reste.</p></div><figure><img src="images/plat.svg" alt="Plat" width="1280" height="853"></figure></section>
 
 <section class="compo compo-61c0dcde" id="assiettes">
 <div class="plats-tete"><h2>Trois assiettes, une table</h2><p>À la table portugaise, les plats restent au milieu et circulent. Trois rôles reviennent toujours.</p></div><div class="plats"><figure class="plat plat-a"><svg viewBox="0 0 220 220" role="img" aria-label="Assiette du milieu"><circle class="fond" cx="110" cy="110" r="108"></circle><circle class="bord" cx="110" cy="110" r="106"></circle><circle class="cerne" cx="110" cy="110" r="84"></circle><path id="arc-a" d="M44 110 A66 66 0 0 1 176 110" fill="none"></path><text><textPath startOffset="50%" text-anchor="middle">le plat du milieu</textPath></text></svg><figcaption>Celui qu'on ne bouge pas. Il reste au centre, et chacun y revient.</figcaption></figure><figure class="plat plat-b"><svg viewBox="0 0 220 220" role="img" aria-label="Assiette qu&#x27;on repasse"><circle class="fond" cx="110" cy="110" r="108"></circle><circle class="bord" cx="110" cy="110" r="106"></circle><circle class="cerne" cx="110" cy="110" r="84"></circle><path id="arc-b" d="M44 110 A66 66 0 0 1 176 110" fill="none"></path><text><textPath startOffset="50%" text-anchor="middle">celui qu'on repasse</textPath></text></svg><figcaption>Le plat qui change de main. On le pousse vers son voisin sans rien demander.</figcaption></figure><figure class="plat plat-c"><svg viewBox="0 0 220 220" role="img" aria-label="Dernière bouchée"><circle class="fond" cx="110" cy="110" r="108"></circle><circle class="bord" cx="110" cy="110" r="106"></circle><circle class="cerne" cx="110" cy="110" r="84"></circle><path id="arc-c" d="M44 110 A66 66 0 0 1 176 110" fill="none"></path><text><textPath startOffset="50%" text-anchor="middle">la dernière bouchée</textPath></text></svg><figcaption>Elle finit dans le plat. Personne ne la prend sans regarder les autres.</figcaption></figure></div>
 </section>
 
-<section class="compo compo-6358187c" id="serve-se">
-<p class="mot">Serve-se</p><div class="piste" aria-hidden="true"><span class="jeton"></span></div><div class="servir-texte"><h2>Les plats font le tour</h2><p>« Serve-se » veut dire : prends, sers-toi, passe-le. Ici, personne ne sert personne. C'est le plat qui se déplace.</p><p>Il revient presque vide. C'est le meilleur signe de la soirée.</p></div>
+<section class="compo compo-aa8778e2" id="serve-se">
+<div class="bande"><p class="mot">Serve-se</p></div><div class="servir-texte"><h2>Les plats font le tour</h2><p>« Serve-se » veut dire : prends, sers-toi, passe-le. Ici, personne ne sert personne. C’est le plat qui se déplace.</p><p>Il revient presque vide. C’est le meilleur signe de la soirée.</p></div>
 </section>
 
 <section class="section"><div class="wrap">
